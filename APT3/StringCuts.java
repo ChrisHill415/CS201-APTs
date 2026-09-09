@@ -1,33 +1,31 @@
- import java.util.Arrays;
- import java.util.HashSet;
+
+ import java.util.ArrayList;
 
  
  public class StringCuts {
      public String[] filter(String[] list, int minLength) {
 
         int size = 0;
-        HashSet<String> filtered = new HashSet<>(Arrays.asList(list));
-        for(String x : filtered)
-        {
-            if(x.length() >= minLength)
-            {
-                size++;
-            }
-        }
-        String[] fin = new String[size];
-        size = 0;
-        for(String x : filtered)
-        {
-            if(x.length() >= minLength)
-            {
-                fin[size] = x;
-                size++;
-            }
-        }
-
-
-
+        ArrayList<String> chris = new ArrayList<>();
         
+        for(int i = 0; i < list.length; i++)
+        {
+            if(!chris.contains(list[i]))
+            {
+                chris.add(list[i]);
+            }
+        }
+
+        String[] fin = new String[chris.size()];
+        
+        for(int i = 0; i < fin.length; i++)
+        {
+            if(chris.get(i).length() >= minLength)
+            {
+                fin[i] = chris.get(i);
+            }
+        }
+
          return fin;
      }
  }
