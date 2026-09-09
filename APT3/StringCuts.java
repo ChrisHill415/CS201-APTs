@@ -10,7 +10,7 @@
         
         for(int i = 0; i < list.length; i++)
         {
-            if(!chris.contains(list[i]))
+            if(!chris.contains(list[i])  && list[i].length() >= minLength)
             {
                 chris.add(list[i]);
             }
