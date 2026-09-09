@@ -11,7 +11,6 @@ public class TxMsg {
         for(String x : splitter)
         {
             String word = "";
-            
             for(int i = 0; i <x.length(); i ++)
             {
                 if(vowel.contains(x.substring(i,i+1)))
@@ -42,7 +41,6 @@ public class TxMsg {
             hasCon = false;
             first = false;
         }
-
         return mess;
       }
    }
