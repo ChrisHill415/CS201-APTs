@@ -8,9 +8,6 @@ public class TxMsg {
         Boolean conBefore = false;
         String[] splitter = original.split(" ");
 
-
-
-
         for(String x : splitter)
         {
             String word = "";
@@ -19,7 +16,6 @@ public class TxMsg {
             {
                 if(vowel.contains(x.substring(i,i+1)))
                 {
-                    
                     conBefore = false;
                 }
                 else
@@ -29,7 +25,6 @@ public class TxMsg {
                         word += x.substring(i,i+1);
                     conBefore = true;
                 }
-
             }
             if(first)
             {
