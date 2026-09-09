@@ -9,8 +9,8 @@ public class TrueSpace {
             else
             {
                 total += clusterSize;
-                i--;
                 sizes[i] = sizes[i] - clusterSize;
+                i--;
             }
         }
 
