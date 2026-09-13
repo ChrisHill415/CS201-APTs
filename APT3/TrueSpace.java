@@ -1,17 +1,26 @@
 public class TrueSpace {
       public long calculateSpace(int[] sizes, int clusterSize) {
-        int count = 0;
+        long count = 0;
         for(int i =0; i<sizes.length; i++)
         {
-            if(sizes[i] > clusterSize)
+            long test = (long)sizes[i];
+            if(test != 0)
             {
-                sizes[i] = sizes[i] - clusterSize;
-                i--;
+                if(test > (long)clusterSize)
+                {
+                    if(test % (long)clusterSize != 0)
+                    {
+                        count = count + 1 + (test/(long)clusterSize);
+                    }
+                    else
+                        count += (test/(long)clusterSize);
+                }
+                else 
+                    count++;
             }
-            count++;
         }
         
 
-        return count * clusterSize;
+        return (long)count * (long)clusterSize;
       }
    }
